@@ -21,7 +21,7 @@ After finishing all 8, the goal is to read any controller in `api-member` and re
 | # | Phase | POC | New concepts | Status |
 |---|---|---|---|---|
 | 1 | Foundation | **URL Shortener** ([repo](https://github.com/chiehLiu/url-shortener-poc)) | ASP.NET Core, DI lifetimes, layered architecture, cache-aside, Redis `INCR`, `IHostedService`, Docker Compose, Swagger, FluentValidation | ✅ Done |
-| 2 | Foundation | Todo API with Auth | JWT, BCrypt password hashing, `[Authorize]`, refresh tokens, user-scoped queries | ⏳ Planned |
+| 2 | Foundation | **Todo API with Auth** ([repo](https://github.com/chiehLiu/todo-auth-poc)) | JWT (in HTTP-only cookies), BCrypt password hashing, `[Authorize]`, refresh-token rotation, logout-all, user-scoped queries | ✅ Done |
 | 3 | Foundation | Notes API with Tests | xUnit, Moq, `WebApplicationFactory`, Testcontainers | ⏳ Planned |
 | 4 | Real-world | Expense API w/ Validation & Error Handling | FluentValidation depth, `ProblemDetails` (RFC 7807), global exception middleware, correlation IDs | ⏳ Planned |
 | 5 | Real-world | Order + Inventory two-service system | `IHttpClientFactory`, typed clients, Polly retries / circuit breaker | ⏳ Planned |

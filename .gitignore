@@ -1,6 +1,7 @@
 # Each POC is its own git repo; do not include them in the curriculum repo.
 # When a new POC is added, its directory should be appended here.
 url-shortener-poc/
+todo-auth-poc/
 
 # OS / editor
 .DS_Store
